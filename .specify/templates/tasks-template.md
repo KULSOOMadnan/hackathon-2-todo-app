@@ -219,13 +219,15 @@ Task: "Create [Entity2] model in src/models/[entity2].py"
 4. **STOP and VALIDATE**: Test User Story 1 independently
 5. Deploy/demo if ready
 
-### Incremental Delivery
+### Constitution-Compliant Delivery
 
 1. Complete Setup + Foundational → Foundation ready
 2. Add User Story 1 → Test independently → Deploy/Demo (MVP!)
 3. Add User Story 2 → Test independently → Deploy/Demo
 4. Add User Story 3 → Test independently → Deploy/Demo
 5. Each story adds value without breaking previous stories
+6. All implementation generated via Claude Code (no manual code writing)
+7. Generated code clean, readable, and maintainable per constitution
 
 ### Parallel Team Strategy
 
@@ -237,6 +239,7 @@ With multiple developers:
    - Developer B: User Story 2
    - Developer C: User Story 3
 3. Stories complete and integrate independently
+4. All work must comply with constitution: no manual code modifications, all behavior traceable to specs
 
 ---
 

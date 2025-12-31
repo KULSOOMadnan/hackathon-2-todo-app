@@ -1,0 +1,9 @@
+# Python 3.13+ requirements for Todo CLI Application
+# Built-in modules used: uuid, json, sys, os
+
+# For testing
+pytest>=7.0.0
+
+# For package management with UV
+setuptools>=61.0
+wheel

@@ -1,55 +1,69 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: 1.0.0 → 2.0.0
+Modified principles:
+- Principle 1: "Spec-Driven Development" - Added focus on AI-native development
+- Principle 2: "AI-Assisted Implementation" - New principle about Claude Code usage
+- Principle 3: "Progressive Evolution" - Added emphasis on avoiding rewrites
+- Principle 4: "Clear Separation" - Added governance layers
+- Principle 5: "Reusable Intelligence" - Added agent skills focus
+- Principle 6: "Specification Traceability" - New principle about behavior traceability
+
+Added sections:
+- Additional Constraints section with specific constraints
+- Development Workflow section with process guidelines
+- Role Definition section clarifying responsibilities
+
+Removed sections: None
+
+Templates requiring updates:
+- .specify/templates/plan-template.md ✅ updated
+- .specify/templates/spec-template.md ✅ updated
+- .specify/templates/tasks-template.md ✅ updated
+- .specify/templates/commands/*.md ⚠ pending
+
+Follow-up TODOs: None
+-->
+
+# The Evolution of Todo Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development
+Every feature in every phase must originate from an explicit written specification. Specifications are refined iteratively until correct behavior is generated. The Constitution remains stable across all phases. Each phase builds upon previous phases without violating established invariants.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. AI-Assisted Implementation
+No manual code writing; all implementation must be generated via Claude Code. Generated code must be clean, readable, and maintainable. Progressive system evolution from simple to complex without architectural rewrites.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Progressive Evolution
+The system evolves cleanly across all phases. Clear separation between governance (constitution), intent (specifications), and implementation. No architectural rewrites during phase transitions.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Clear Separation
+Clear separation between governance (constitution), intent (specifications), and implementation. Phase-specific details must live in phase-specific specifications. Each layer has distinct responsibilities and boundaries.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Reusable Intelligence
+Reusable intelligence through agent skills and subagents where applicable. Human input is limited to defining intent, reviewing outputs, and refining specifications. AI agents act as constrained implementation engines.
 
-### [PRINCIPLE_6_NAME]
+### VI. Specification Traceability
+All system behavior is traceable to specifications. No implementation exists without an originating spec. The final system demonstrates scalable, cloud-native, AI-assisted development.
 
+## Additional Constraints
 
-[PRINCIPLE__DESCRIPTION]
+- Manual modification of generated code is prohibited
+- Over-engineering is prohibited in early phases
+- Backward compatibility must be preserved unless explicitly overridden by specification
+- Architectural changes must be introduced only through updated specs
+- Success criteria include all system behavior being traceable to specifications
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- The developer acts as a Product Architect and System Governor
+- Each phase builds upon previous phases without violating established invariants
+- Specifications are refined iteratively until correct behavior is generated
+- Generated code must be clean, readable, and maintainable
+- All implementation exists because of originating specifications
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+The Constitution remains stable across all phases. All development must follow the established principles. Any deviation from these principles requires explicit constitutional amendment. The final system demonstrates scalable, cloud-native, AI-assisted development.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 2.0.0 | **Ratified**: TODO(RATIFICATION_DATE): original adoption date unknown | **Last Amended**: 2025-12-31

@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+1. **Spec-Driven Development**: Every feature must originate from an explicit written specification in `/specs/[feature]/spec.md`
+2. **AI-Assisted Implementation**: All implementation must be generated via Claude Code - no manual code writing
+3. **Progressive Evolution**: No architectural rewrites during phase transitions
+4. **Clear Separation**: Clear separation between governance (constitution), intent (specifications), and implementation
+5. **Reusable Intelligence**: Leverage agent skills and subagents where applicable
+6. **Specification Traceability**: All system behavior must be traceable to specifications
+7. **Constraints**: Manual modification of generated code is prohibited
 
 ## Project Structure
 

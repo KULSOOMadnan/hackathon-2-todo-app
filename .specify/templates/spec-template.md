@@ -105,6 +105,8 @@
 <!--
   ACTION REQUIRED: Define measurable success criteria.
   These must be technology-agnostic and measurable.
+  Must align with constitution: All system behavior traceable to specifications,
+  generated code clean and maintainable, no manual modifications.
 -->
 
 ### Measurable Outcomes
@@ -113,3 +115,11 @@
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
 - **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
 - **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+
+### Constitution Compliance
+
+- **CC-001**: All implementation must be generated via Claude Code (no manual code writing)
+- **CC-002**: Generated code must be clean, readable, and maintainable
+- **CC-003**: All system behavior must be traceable to specifications
+- **CC-004**: Manual modification of generated code is prohibited
+- **CC-005**: Each phase builds upon previous phases without violating established invariants
