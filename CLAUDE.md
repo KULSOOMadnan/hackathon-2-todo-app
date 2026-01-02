@@ -27,41 +27,6 @@ Each phase builds on the previous one and has **its own specifications**.
 
 ⚠️ Do not implement future-phase concepts early.
 
----
-
-## Spec-Kit Structure
-
-All specifications live under `/specs` and are treated as the **single source of truth**.
-
-/specs
-/overview
-project-overview.md # Overall project vision & phase breakdown
-
-/phases
-/phase-1
-sp.specify.md # What to build
-sp.plan.md # High-level plan
-sp.tasks.md # Executable task breakdown
-
-bash
-Copy code
-/phase-2
-/phase-3
-/phase-4
-/phase-5
-/specs-history
-Immutable record of all finalized specs
-
-yaml
-Copy code
-
-Rules:
-- Each phase **must have its own specs**
-- Specs must be approved **before implementation**
-- Completed phase specs must be copied to `/specs-history`
-- Never modify historical specs
-
----
 
 ## How to Use Specs (Mandatory Workflow)
 
@@ -176,3 +141,42 @@ If any instruction conflicts with:
 👉 **The stricter rule wins.**
 
 ---
+
+# Todo App — Hackathon II
+
+## Project Overview
+This repository contains a multi-phase Todo application built using Spec-Driven Development with Claude Code and Spec-Kit Plus.
+
+The project evolves across five phases:
+1. Console Application
+2. Full-Stack Web Application
+3. AI Chatbot Interface
+4. Local Kubernetes Deployment
+5. Cloud-Native Distributed System
+
+## Spec-Kit Structure
+- /sepcs/phases/001-phases - phases folder 
+- /specs/overview.md — Current phase overview
+- /specs/features/ — Feature definitions
+- /specs/api/ — API contracts
+- /specs/database/ — Database schema
+- /specs/ui/ — UI structure and components
+
+## Rules
+- Always read specs before implementing
+- Never write code manually
+- Modify specs if behavior is incorrect
+- Reference specs using @specs/path/file.md
+
+## Monorepo Structure
+- /frontend — Next.js application
+- /backend — FastAPI application
+
+## Workflow
+1. Read spec
+2. Clarify ambiguities
+3. Plan architecture
+4. Break into tasks
+5. Generate code via Claude Code
+
+Claude Code must follow all specs and the project constitution.

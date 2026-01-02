@@ -37,7 +37,7 @@ class Todo:
             str: Formatted string showing ID, title, and completion status
         """
         status = "✓" if self.completed else "○"
-        return f"[{status}] {self.id[:8]}...: {self.title}"
+        return f"[{status}] {self.id}: {self.title}"
 
     def __repr__(self) -> str:
         """
@@ -46,7 +46,7 @@ class Todo:
         Returns:
             str: Detailed representation of the Todo instance
         """
-        return f"Todo(id='{self.id}', title='{self.title}', completed={self.completed}, description='{self.description}')"
+        return f"Todo(id={self.id}, title='{self.title}', completed={self.completed}, description='{self.description}')"
 
     def to_dict(self) -> dict:
         """

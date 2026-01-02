@@ -4,7 +4,6 @@ CLI Interface for the in-memory todo console application.
 This module handles user input/output and provides the menu-driven interface.
 """
 from typing import Optional
-import uuid
 import sys
 import os
 
